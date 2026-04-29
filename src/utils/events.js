@@ -4,7 +4,6 @@ const POOL_ADDRESS = '0x45125fa442c15aC487B249C2f94cc4Bc1Ba82a79';
 const RPC_URL = 'https://bsc-testnet-rpc.publicnode.com';
 const BLOCK_WINDOW = 49999;
 
-// Replace the event signature below with your actual Swap event
 const POOL_ABI = [
     'event Swap(address indexed user, address tokenIn, address tokenOut, uint256 amountIn, uint256 amountOut)'
 ];
