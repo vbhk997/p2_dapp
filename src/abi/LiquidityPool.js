@@ -1,0 +1,16 @@
+export const POOL_ABI = [
+    'function addLiquidity(uint256 amountA, uint256 amountB)',
+    'function swap(address tokenIn_input, uint256 amountIn_input)',
+    'function removeLiquidity(uint256 shares)',
+    'function reserveA() view returns (uint256)',
+    'function reserveB() view returns (uint256)',
+    'function tokenA() view returns (address)',
+    'function tokenB() view returns (address)',
+    'function liquidity(address) view returns (uint256)',
+    'function totalliquidity() view returns (uint256)',
+    'function fee_num() view returns (uint256)',
+    'function fee_denom() view returns (uint256)',
+    'event liquidityAdded(address indexed provider, uint256 amountA, uint256 amountB)',
+    'event liquidityRemoved(address indexed provider, uint256 amountA, uint256 amountB)',
+    'event Swap(address indexed user, address tokenIn, address tokenOut, uint256 amountIn, uint256 amountOut)',
+];
